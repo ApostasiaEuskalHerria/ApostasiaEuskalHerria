@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostasia Euskal Herrian</title>
+    <style>
+        /* Estilo orokorrak - argiak eta profesionalak */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7fb;
+            color: #1e2a3a;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #0b3b5c;
+            border-left: 6px solid #2b7a62;
+            padding-left: 16px;
+            margin-bottom: 10px;
+        }
+        .azpititulua {
+            color: #4a5b6e;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            padding-left: 22px;
+        }
+        /* Nabigazio menua */
+        .menu {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            border-bottom: 2px solid #e9edf2;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        .menu a {
+            text-decoration: none;
+            color: #1e2a3a;
+            font-weight: 600;
+            padding: 8px 0;
+            border-bottom: 3px solid transparent;
+            transition: 0.2s;
+        }
+        .menu a:hover {
+            border-bottom-color: #2b7a62;
+            color: #0b3b5c;
+        }
+
+        /* Pestaña sistema (ELIZBARRUTIAK) */
+        .tab-botoiak {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 20px 0 25px 0;
+        }
+        .tab-botoiak button {
+            background: #e9edf2;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            color: #1e2a3a;
+            transition: 0.2s;
+            font-size: 0.95rem;
+        }
+        .tab-botoiak button:hover {
+            background: #d0d9e3;
+        }
+        .tab-botoiak button.aktibo {
+            background: #0b3b5c;
+            color: white;
+        }
+        .edukia-tab {
+            display: none; /* Denak ezkutuan hasieran */
+            background: #f8faff;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #e0e6ef;
+        }
+        .edukia-tab.ikusi {
+            display: block; /* Hemen erakutsiko dugu aktibo dagoena */
+        }
+        .elizbarruti-helbidea {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #2b7a62;
+            margin: 10px 0;
+        }
+        .urratsak {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .urratsak li {
+            margin-bottom: 10px;
+        }
+        footer {
+            margin-top: 40px;
+            border-top: 1px solid #e0e6ef;
+            padding-top: 20px;
+            text-align: center;
+            color: #7a8a9e;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- GOIBURUA -->
+    <h1>✝️ Apostasia Euskal Herrian</h1>
+    <p class="azpititulua">Elizatik ofizialki irteteko prozesuan laguntzeko gida argia eta eguneratua</p>
+
+    <!-- MENUA (Orrialde barruko loturak) -->
+    <div class="menu">
+        <a href="#nor-gara">Nor gara</a>
+        <a href="#zergatik">Zergatik apostatu</a>
+        <a href="#nola">Nola apostatu</a>
+        <a href="#elizbarrutiak">Elizbarrutiak</a>
+    </div>
+
+    <!-- 1. NOR GARA ATALA -->
+    <section id="nor-gara" style="margin-bottom: 40px;">
+        <h2>👥 Nor gara</h2>
+        <p>Herritar talde bat gara, Euskal Herriko sinesgabe, agnostiko eta fededun ohiei laguntzeko asmoz sortua. 
+        <strong>Ez dugu elkarte erlijioso edo politikoarekin loturarik</strong>; gure helburua bakarra da: prozesu burokratikoa argitzea eta jendeari bere erabakian aurrera egiten laguntzea.</p>
+    </section>
+
+    <!-- 2. ZERGATIK APOSTATU ATALA -->
+    <section id="zergatik" style="margin-bottom: 40px;">
+        <h2>❓ Zergatik apostatu?</h2>
+        <ul>
+            <li><strong>Kontzientzia askatasuna:</strong> Zure sinesmenak erabakitzeko eskubidea.</li>
+            <li><strong>Datuen kontrola:</strong> Elizako erregistroetatik zure datuak kentzea.</li>
+            <li><strong>Berrikuntza soziala:</strong> Eliza katolikoak gizartean duen eraginari dagokionez, posizio argia hartzea.</li>
+        </ul>
+    </section>
+
+    <!-- 3. NOLA APOSTATU ATALA (Urratsez urrats) -->
+    <section id="nola" style="margin-bottom: 40px;">
+        <h2>📄 Nola apostatu (urratsez urrats)</h2>
+        <div class="urratsak">
+            <ol>
+                <li><strong>Bataio-agiria eskatu:</strong> Joan zaitez bataiatu zintuzten parrokian eta eskatu agiri ofiziala (edo ziurtagiria).</li>
+                <li><strong>Inprimakia prestatu:</strong> Zure datu pertsonalak eta apostasia eskatzen duzula adierazten duen idatzia (ez da formula magikorik behar, argia izan dadila).</li>
+                <li><strong>NANaren fotokopia (konpultsatua):</strong> Ziurtatu NANaren bi aldeak agertzea.</li>
+                <li><strong>Bidali gotzaindegiari:</strong> Gutun bat idatzi (izenburua: "Apostasia eskatzen dut") eta dokumentu guztiak erantsi. Posta arruntez edo bulegoan aurkeztuta.</li>
+                <li><strong>Itxaron erantzuna:</strong> Normalean hilabete batzuetan erantzuten dute. Jasotako erantzuna gorde ezazu!</li>
+            </ol>
+            <p style="margin-top: 15px; background: #f0f4fb; padding: 12px; border-radius: 8px;">💡 <strong>Aholkua:</strong> Bidali gutuna <strong>buletina ziurtatuarekin</strong> (acuse de recibo) frogatzeko entregatu egin zela.</p>
+        </div>
+    </section>
+
+    <!-- 4. ELIZBARRUTIAK (PESTAÑA SISTEMA) -->
+    <section id="elizbarrutiak">
+        <h2>🗺️ Elizbarruti bakoitzaren informazioa</h2>
+        <p style="margin-bottom: 10px;">Hautatu zure elizbarrutia behean, datu zehatzak eta helbideak ikusteko:</p>
+
+        <!-- Pestaña botoiak -->
+        <div class="tab-botoiak">
+            <button class="aktibo" data-tab="bilbo">Bilbo</button>
+            <button data-tab="donostia">Donostia</button>
+            <button data-tab="gasteiz">Gasteiz</button>
+            <button data-tab="irunea">Iruñea-Tutera</button>
+        </div>
+
+        <!-- EDUKI PESTAÑAK -->
+        <!-- BILBO -->
+        <div id="bilbo" class="edukia-tab ikusi">
+            <h3>Bilboko Elizbarrutia</h3>
+            <div class="elizbarruti-helbidea">
+                <strong>📌 Gotzaindegia:</strong> Calle María Díaz de Haro, 4, 48001 Bilbo.<br>
+                <strong>📞 Telefonoa:</strong> 944 790 000 (ohiko ordutegian).
+            </div>
+            <p><strong>Prozedura:</strong> Aurreko atalean azaldutako dokumentazioa bidali helbide honetara, "Apostasia" gaia jarriz. Buletin ziurtatua erabiltzea gomendatzen dute.</p>
+        </div>
+
+        <!-- DONOSTIA -->
+        <div id="donostia" class="edukia-tab">
+            <h3>Donostiako Elizbarrutia</h3>
+            <div class="elizbarruti-helbidea">
+                <strong>📌 Gotzaindegia:</strong> Calle Usandizaga, 1, 20002 Donostia.<br>
+                <strong>📞 Telefonoa:</strong> 943 460 000.
+            </div>
+            <p><strong>Prozedura:</strong> Gutuna eta agiriak postaz bidali. Aukera ere badago bulegoan bertan aurkeztea, baina hitzordua eskatzea komeni da.</p>
+        </div>
+
+        <!-- GASTEIZ -->
+        <div id="gasteiz" class="edukia-tab">
+            <h3>Gasteizko Elizbarrutia</h3>
+            <div class="elizbarruti-helbidea">
+                <strong>📌 Gotzaindegia:</strong> Calle Postas, 24, 01005 Gasteiz.<br>
+                <strong>📞 Telefonoa:</strong> 945 200 000.
+            </div>
+            <p><strong>Prozedura:</strong> Postaz bidaltzea da ohikoena. Gogoratu zure harremanetarako datu zehatzak uztea.</p>
+        </div>
+
+        <!-- IRUÑEA-TUTERA -->
+        <div id="irunea" class="edukia-tab">
+            <h3>Iruñea-Tuterako Elizbarrutia</h3>
+            <div class="elizbarruti-helbidea">
+                <strong>📌 Gotzaindegia:</strong> Calle Curia, 3, 31001 Iruñea.<br>
+                <strong>📞 Telefonoa:</strong> 948 210 000.
+            </div>
+            <p><strong>Prozedura:</strong> Dokumentuak postaz helbide honetara bidali. Nafarroako kasuan, parrokian bertan ere eskatu dezakete bataio-agiria.</p>
+        </div>
+    </section>
+
+    <footer>
+        ⚠️ Webgune hau informazio-helburuetarako sortua da. Prozedurak aldatu daitezke; beti egiaztatu elizbarrutiaren webgune ofiziala azken eguneraketak ikusteko.<br>
+        &copy; 2026 Apostasia Euskal Herrian - Kode librea eta doakoa.
+    </footer>
+</div>
+
+<!-- JAVASCRIPT: Pestañak funtzionatzeko -->
+<script>
+    // 1. Botoi guztiak hartu
+    const botoiak = document.querySelectorAll('.tab-botoiak button');
+    // 2. Eduki-tab guztiak hartu
+    const tabEdukiak = document.querySelectorAll('.edukia-tab');
+
+    // 3. Botoi bakoitzari entzule bat jarri
+    botoiak.forEach(botoia => {
+        botoia.addEventListener('click', function() {
+            // a) Botoi guztiei 'aktibo' klasea kendu
+            botoiak.forEach(b => b.classList.remove('aktibo'));
+            // b) Botoi honi 'aktibo' klasea jarri
+            this.classList.add('aktibo');
+
+            // c) Tab edukia guztiak ezkutatu ('ikusi' klasea kendu)
+            tabEdukiak.forEach(tab => tab.classList.remove('ikusi'));
+
+            // d) Data-tab atributua irakurri (bilbo, donostia...)
+            const tabId = this.getAttribute('data-tab');
+            // e) ID hori duen tab-a aukeratu eta 'ikusi' klasea jarri
+            const aktiboTab = document.getElementById(tabId);
+            if (aktiboTab) {
+                aktiboTab.classList.add('ikusi');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
